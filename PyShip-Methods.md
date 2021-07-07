@@ -18,7 +18,7 @@ Places the ship on the grid by placing one ship space and calling itself to plac
 
 Checks corrdinate (fireX, fireY) for a ship space, returns a two values. The first value indicates HIT or MISS, the second value indicates WIN, LOSE, or CONT
 
-return (string, string)
+     return (string, string)
 
 # hit(hitX: int,hitY: int)
 
