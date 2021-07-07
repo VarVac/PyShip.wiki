@@ -1,6 +1,6 @@
 # createPlaceVector(placeCase: int): 
 
-returns a tuple (1,0) to indicate that the ship should be placed horizontally or (0,1) to indicate the ship should be placed vertically
+returns a (1,0) to indicate that the ship should be placed horizontally or (0,1) to indicate the ship should be placed vertically
    
     return (int, int)
      
