@@ -34,12 +34,12 @@ Checks the numHits with the shipSize to see if the ship is sunk
 
 # checkLost()
 
-checks the number of tries to see if the game is lost
+Checks the number of tries to see if the game is lost
 
 # sunk()
 
-determines game behavior when the ship is sunk
+Determines game behavior when the ship is sunk
 
 # lose
 
-determines game behacior on loss
+Determines game behacior on loss
